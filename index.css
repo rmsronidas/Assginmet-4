@@ -80,7 +80,7 @@ font-size: 32px;
   padding-top: 22px;
 }
 
-/* tabs */
+
 .tabs{
   margin-top: 12px;
 
@@ -157,7 +157,7 @@ background: #fff;
 
 
 
-/*status  */
+
 .status{
   margin-top: 12px;
   padding: 6px 10px;
@@ -198,12 +198,12 @@ background: #fff;
   border-radius: 4px;
   border: 1px solid #f4e1e1;
 }
-/* interiveq button */
+/* interivew button green  */
 .inter_btn{
   border-color: #16a34a;
   color: #16a34a;
 }
-/* rejection buttoon */
+/* rejection buttoon red*/
 .rej_btn{
   border-color: #ef4444;
   color: #ef4444;
@@ -250,12 +250,6 @@ background: #fff;
 .hidden {
   display: none;
 }
-
-
-
-
-
-
 
 /* responsive  */
 @media (max-width: 768px) {
