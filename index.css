@@ -1,0 +1,265 @@
+
+* {
+  box-sizing: border-box;
+}
+
+
+.empty-box{
+  background: #fff;
+
+  border: 1px solid #e2e8f0;
+  text-align: center;
+
+  margin-top: 18px;
+  padding: 50px 20px;
+  border-radius: 16px;
+}
+
+.empty-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.container{
+  max-width: 1000px;
+  margin: 0 auto;
+
+  padding: 20px;
+}
+
+h1{
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.dashboard{
+  display: flex;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.option{
+  flex: 1;
+  background: #ffffff;
+  border: 1px solid #ffffff;
+
+box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  padding: 18px;
+  border-radius: 14px;
+}
+
+.option p{
+  margin: 0;
+color: #64748b;
+  font-size: 14px;
+}
+
+.option h2{
+  margin: 10px 0 0;
+
+font-size: 32px;
+}
+
+.green{
+
+  color: green;
+}
+
+.red{
+  
+  color: red;
+}
+/*for header */
+
+.section-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 32px;
+  padding-top: 22px;
+}
+
+/* tabs */
+.tabs{
+  margin-top: 12px;
+
+ display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tab{
+
+padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  font-weight: 700;
+
+background: #fff;
+  cursor: pointer;
+}
+
+.tab.active{
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+#jobcontainer{
+  margin-top: 18px;
+}
+
+.job-card{
+  background: #fff;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  margin-top: 14px;
+}
+
+.top{
+  display: flex;
+
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.job-card h3{
+  margin: 0;
+
+  font-size: 18px;
+}
+
+.position{
+  margin: 6px 0 0;
+  color: #334155;
+  font-weight: 700;
+}
+/* details */
+.det{
+
+  margin: 10px 0 0;
+ color: #64748b;
+
+  font-size: 14px;
+}
+
+/* job er descripation */
+.desc{
+  margin: 12px 0 0;
+  color: #475569;
+  line-height: 1.55;
+}
+
+
+
+
+/*status  */
+.status{
+  margin-top: 12px;
+  padding: 6px 10px;
+ 
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+   font-size: 12px;
+  font-weight: 800;
+  display: inline-block;
+  background: #f1f5f9;
+}
+
+.status.interview {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #047857;
+}
+
+.status.rejected{
+  background: #fff1f2;
+  border-color: #fecdd3;
+  color: #be123c;
+}
+
+.act {
+  padding: 10px 14px;
+  margin-top: 14px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.act button{
+  cursor: pointer;
+  background: #ffffff;
+  font-weight: 800;
+  padding: 10px 14px;
+  border-radius: 4px;
+  border: 1px solid #f4e1e1;
+}
+/* interiveq button */
+.inter_btn{
+  border-color: #16a34a;
+  color: #16a34a;
+}
+/* rejection buttoon */
+.rej_btn{
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+.inter_btn.active{
+  background: #16a34a;
+  color: #fff;
+  border-color: #16a34a;
+}
+
+.rej_btn.active {
+  background: #ef4444;
+  color: #fff;
+  border-color: #ef4444;
+}
+
+
+
+/* for delete icon */
+.icon-delete{
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+
+  border: 1px solid #e2e8f0;
+  background: #fff;
+ 
+
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.icon-delete span{
+  font-size: 18px;
+  line-height: 1;
+}
+
+.icon-delete:hover{
+  background: #a15959;
+}
+
+.hidden {
+  display: none;
+}
+
+
+
+
+
+
+
+/* responsive  */
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+}

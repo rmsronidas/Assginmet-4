@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <det charset="UTF-8" />
+    <det name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Tracker</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+<main class="container">
+      <h1>Job Application Tracker</h1>
+  
+      <!-- 3 option -->
+      <section class="dashboard">
+        <div class="option">
+          <p>Total</p>
+
+          <h2 id="ttlcnt">8</h2>
+        </div>
+
+        <div class="option">
+          <p>Interview</p>
+
+          <h2 id="interviewcnt" class="green">0</h2>
+        </div>
+
+        <div class="option">
+          <p>Rejected</p>
+
+          <h2 id="rejcont" class="red">0</h2>
+        </div>
+      </section>
+
+  
+      <section class="section-header">
+        <h2>Available Jobs</h2>
+
+        <p id="tabCount">8 jobs</p>
+      </section>
+
+
+      <div class="tabs" role="tablist" aria-label="Job filter tabs">
+        <button class="tab active" data-tab="all" role="tab">All</button>
+
+        <button class="tab" data-tab="interview" role="tab">Interview</button>
+        <button class="tab" data-tab="rejected" role="tab">Rejected</button>
+      </div>
+
+
+      <section id="jobcontainer">
+
+        <article class="job-card" data-id="job-1" data-status="">
+          <div class="top">
+            <div>
+
+              <h3>Roni First Corp</h3>
+
+            <p class="position">React Native Developer</p>
+              <p class="det">Remote • Full-time • $130,000 - $175,000</p>
+            </div>
+
+            <button class="icon-delete" title="Delete" aria-label="Delete">
+              <span aria-hidden="true">🗑</span>
+            </button>
+          </div>
+
+          <span class="status">Not applied</span>
+          <p class="desc">
+            Build cross-platform mobile apps using React Native focusing on performance and UI polish.
+          </p>
+
+          <div class="act">
+            <button class="inter_btn" type="button">Interview</button>
+            <button class="rej_btn" type="button">Rejected</button>
+          </div>
+        </article>
+
+
+        <article class="job-card" data-id="job-2" data-status="">
+          <div class="top">
+            <div>
+              <h3>WebFlow Agency</h3>
+
+            <p class="position">Web Designer & Developer</p>
+              <p class="det">Los Angeles, CA • Part-time • $80,000 - $120,000</p>
+            </div>
+
+            <button class="icon-delete" title="Delete" aria-label="Delete">
+              <span aria-hidden="true">🗑</span>
+            </button>
+          </div>
+
+          <span class="status">Not applied</span>
+          <p class="desc">
+            Create modern responsive websites and improve client branding experience with strong visual design.
+          </p>
+
+          <div class="act">
+
+            <button class="inter_btn" type="button">Interview</button>
+            <button class="rej_btn" type="button">Rejected</button>
+          </div>
+        </article>
+
+
+        <article class="job-card" data-id="job-3" data-status="">
+          <div class="top">
+            <div>
+              <h3>DataPulse Analytics</h3>
+            
+            <p class="position">Frontend Engineer (React)</p>
+              <p class="det">Austin, TX • Full-time • $110,000 - $150,000</p>
+            </div>
+
+            <button class="icon-delete" title="Delete" aria-label="Delete">
+              <span aria-hidden="true">🗑</span>
+            </button>
+          </div>
+
+          <span class="status">Not applied</span>
+          <p class="desc">
+            Build analytics dashboards, data tables, and charts with clean UX and accessible UI components.
+          </p>
+
+          <div class="act">
+            <button class="inter_btn" type="button">Interview</button>
+            <button class="rej_btn" type="button">Rejected</button>
+          </div>
+        </article>
+
+
+        <article class="job-card" data-id="job-4" data-status="">
+          <div class="top">
+            <div>
+              <h3>CloudNine Systems</h3>
+
+            <p class="position">Junior Full-Stack Developer</p>
+            <p class="det">New York, NY • Full-time • $75,000 - $95,000</p>
+            </div>
+
+            <button class="icon-delete" title="Delete" aria-label="Delete">
+              <span aria-hidden="true">🗑</span>
+            </button>
+          </div>
+
+          <span class="status">Not applied</span>
+          <p class="desc">
+            Work on Node.js APIs and frontend tasks, fix bugs, write tests, and ship features weekly.
+          </p>
+
+          <div class="act">
+            <button class="inter_btn" type="button">Interview</button>
+            <button class="rej_btn" type="button">Rejected</button>
+          </div>
+        </article>
+
+
+        <article class="job-card" data-id="job-5" data-status="">
+          <div class="top">
+            <div>
+              <h3>HealthBridge Tech</h3>
+
+            <p class="position">UI Engineer</p>
+              <p class="det">Remote • Contract • $60/hr - $85/hr</p>
+            </div>
+
+            <button class="icon-delete" title="Delete" aria-label="Delete">
+              <span aria-hidden="true">🗑</span>
+            </button>
+          </div>
+
+          <span class="status">Not applied</span>
+          <p class="desc">
+            Create patient-friendly UI components, ensure WCAG accessibility, and polish interactions.
+          </p>
+
+          <div class="act">
+            <button class="inter_btn" type="button">Interview</button>
+            <button class="rej_btn" type="button">Rejected</button>
+          </div>
+        </article>
+
+
+        <article class="job-card" data-id="job-6" data-status="">
+          <div class="top">
+            <div>
+              <h3>FinStack Labs</h3>
+              <p class="position">Software Engineer (Frontend)</p>
+              <p class="det">Toronto, CA • Full-time • $95,000 - $130,000</p>
+            </div>
+
+            <button class="icon-delete" title="Delete" aria-label="Delete">
+              <span aria-hidden="true">🗑</span>
+            </button>
+          </div>
+
+          <span class="status">Not applied</span>
+          <p class="desc">
+            Develop finance dashboards, optimize performance, and maintain a shared UI library.
+          </p>
+
+          <div class="act">
+            <button class="inter_btn" type="button">Interview</button>
+            <button class="rej_btn" type="button">Rejected</button>
+          </div>
+        </article>
+
+
+        <article class="job-card" data-id="job-7" data-status="">
+          <div class="top">
+            <div>
+              <h3>EduSpark Platform</h3>
+              <p class="position">JavaScript Developer (EdTech)</p>
+              <p class="det">Dhaka, BD • Full-time • ৳70,000 - ৳120,000</p>
+            </div>
+
+            <button class="icon-delete" title="Delete" aria-label="Delete">
+              <span aria-hidden="true">🗑</span>
+            </button>
+          </div>
+
+          <span class="status">Not applied</span>
+          <p class="desc">
+            Build learning dashboards, integrate REST APIs, and improve student experience on mobile.
+          </p>
+
+          <div class="act">
+            <button class="inter_btn" type="button">Interview</button>
+            <button class="rej_btn" type="button">Rejected</button>
+          </div>
+        </article>
+
+        <article class="job-card" data-id="job-8" data-status="">
+          <div class="top">
+            <div>
+              <h3>PixelCraft Studio</h3>
+              <p class="position">Frontend Developer (Next.js)</p>
+              <p class="det">Berlin, DE • Full-time • €55,000 - €78,000</p>
+            </div>
+
+            <button class="icon-delete" title="Delete" aria-label="Delete">
+              <span aria-hidden="true">🗑</span>
+            </button>
+          </div>
+
+          <span class="status">Not applied</span>
+          <p class="desc">
+            Create SEO-friendly pages, improve site speed, and build reusable modules for product teams.
+          </p>
+
+          <div class="act">
+            <button class="inter_btn" type="button">Interview</button>
+            <button class="rej_btn" type="button">Rejected</button>
+          </div>
+        </article>
+      </section>
+
+  <section id="emptystate" class="hidden">
+        <div class="empty-box">
+          <div class="empty-icon" aria-hidden="true"><img src="jobs.png" alt=""></div>
+          <h3>No jobs available</h3>
+          <p>Check back soon for new job opportunities</p>
+        </div>
+  </section>
+</main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
