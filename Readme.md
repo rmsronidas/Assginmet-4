@@ -1,25 +1,48 @@
 1. What is the difference between getElementById, getElementsByClassName, and querySelector / querySelectorAll?
-answer : There is so many diference between  getElementById, getElementsByClassName, and querySelector.You use the method getElementById() to find a single HTML element using its ID. Because IDs are unique, this method can only yield one result. However, if you want to locate multiple elements by their class name, you would use the method getElementsByClassName(). The latter method will return an HTMLCollection of all the matching elements that look like arrays, but they are not actual arrays.
- 
-Similarly, use the method querySelector() to locate the first element that matches a specific CSS selector.Selectors may include ID, class, tag, or other valid CSS selectors. And to find all the elements that match a CSS selector, you would use the method querySelectorAll(), which produces a NodeList that has access to methods such as forEach(). The biggest difference between these methods is in relation to how the elements are selected from the collection and what the collection is returned as.
+
+answer : The getElementById() method allows you to find a single element from the page based on its unique id. Because the id of an element can only ever exist once in the document, it will only ever return a single item from your request. The getElementsByClassName() method will find the desired elements associated to a particular class name and return an HTML collection of those elements (the HTML collection is not a real array, but rather a collection). The querySelector() method allows you to find the first element that matches any CSS selector (whether it’s an id, class, tag, or valid CSS selector). The querySelectorAll() method will return every single element that matches the provided CSS selector in a NodeList (which has built-in methods such as forEach()). The most distinct difference between these methods is the number of elements returned and type of selector used in order to match the elements that are returned.
 
 
-Example:
+Example:const tabs = document.querySelectorAll(".tab");
+        const jobcontainer = document.getElementById("jobcontainer");
 
 
 
 
-Example:
+
 2. How do you create and insert a new element into the DOM?
-answer : To create and insert a new element into the DOM, first we use document.createElement() to create the element. After creating it, we can add text, class, id, or attributes to it. Then we insert it into the webpage using methods like appendChild(), append(), or prepend(). So the process is simple: create the element, modify it if needed, and then attach it to a parent element in the DOM.
+
+Answer : The steps for creating a new DOM element generally fall into three categories: (1) create an element using the JavaScript HTML DOM function 'document.createElement()', (2) modify the new element's properties (i.e., text content, CSS classes, and/or other attributes), and (3) insert the new element into an existing element using DOM methods (i.e., appendChild, append, etc.). Therefore, the typical sequence of steps would be as follows: create, modify, and append.
+
+For example: const newCard = document.createElement("div");
+    newCard.classList.add("job-card");
+    jobcontainer.appendChild(newCard);
 
 3. What is Event Bubbling? And how does it work?
-Answer:
-Event Bubbling is a process where an event starts from the target element and then moves upward to its parent elements. For example, if we click a button inside a div, first the button’s event will run, then the div’s event will run, and then the body’s event will run. So the event travels from child to parent. This upward movement of the event is called Event Bubbling, and it happens automatically in JavaScript unless we stop it.
+
+Answer: When an event occurs on a DOM element, this is called Event Bubbling. Essentially, this means when you click on an element within the DOM tree, first the child event is executed, followed by all of its parent events in the order of their position in the DOM tree .
+
+example: jobcontainer.addEventListener("click",(e)=>{
+
+    When we click Interview, Rejected, or Delete button inside a job card, the event first happens on that button and then bubbles up to jobcontainer. That is why the parent container can detect which button was clicked using e.target.
 
 4. What is Event Delegation in JavaScript? Why is it useful?
-Answer:Event Delegation is a technique where we add an event listener to a parent element instead of adding separate event listeners to multiple child elements. The parent listens for the event and checks which child triggered it using the event target. This is useful because it improves performance, reduces memory usage, and also works for dynamically added elements. Instead of adding many event listeners, we can manage everything with one listener on the parent.
+
+Answer: In Event Delegation, we create just one event listener for a parent rather than having many separate event listeners on many children. The parent node will listen for all events and be able to identify which child generated the corresponding event by referring to the event.target. This method is advantageous in terms of improved performance, reduced use of memory, and accommodating for elements added dynamically using JavaScript after the page is loaded.
+
+example :jobcontainer.addEventListener("click",(e)=>{
+
+    Instead of adding click event to every .inter_btn, .rej_btn, and .icon-delete, you added one event listener to jobcontainer and checked:
+
+    if (e.target.classList.contains("inter_btn"))
+    if (e.target.classList.contains("rej_btn"))
+    if (e.target.closest(".icon-delete"))
 
 
 5. What is the difference between preventDefault() and stopPropagation() methods?
-Answer:preventDefault() is used to stop the default behavior of the browser. For example, it can stop a form from submitting or stop a link from opening. On the other hand, stopPropagation() is used to stop the event from moving upward to parent elements, which means it stops event bubbling. So the difference is that preventDefault() stops the browser’s default action, while stopPropagation() stops the event flow in the DOM.
+
+Answer: The preventDefault() function stops the default action of the browser, like stopping a form from submitting or stopping a link from opening. 
+
+The stopPropagation() function stops an event from bubbling to its parent elements, thus stopping the event from propagating.
+
+ So, the difference is that preventDefault() controls browser action, and stopPropagation() controls the flow of an event in the DOM.
